@@ -1,5 +1,3 @@
-# ToCurrency(...)
-
 Formatar valores numéricos em moeda.
 
 ```csharp
