@@ -7,7 +7,7 @@ Atualmente em construção, o objetivo é fornecer uma biblioteca de recursos ú
 ## Recursos Disponíveis (em constante atualização)
 
 ### Extensões para Números
-- **[ToCyrrency](https://github.com/wagnerpt/W4G.Extensions/wiki/ToCurrency(...))**: Extensões para trabalhar com formação de valores monetários. Aplica-se a: tipos int, double ou decimal.
+- **[ToCurrency](https://github.com/wagnerpt/W4G.Extensions/wiki/ToCurrency(...))**: Extensões para trabalhar com formação de valores monetários. Aplica-se a: tipos int, double ou decimal.
 
 ### Extensões para Strings
 - **RetornarSomenteNumero**: Retorna somente os números contido em uma string.
