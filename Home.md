@@ -7,7 +7,7 @@ Atualmente em construção, o objetivo é fornecer uma biblioteca de recursos ú
 ## Recursos Disponíveis (em constante atualização)
 
 ### Extensões para Números
-- **ToCurrency**: Extensões para trabalhar com formação de valores monetários. Aplica-se a: tipos int, double ou decimal.
+- **[ToCyrrency](https://github.com/wagnerpt/W4G.Extensions/wiki/ToCurrency(...))**: Extensões para trabalhar com formação de valores monetários. Aplica-se a: tipos int, double ou decimal.
 
 ### Extensões para Strings
 - **RetornarSomenteNumero**: Retorna somente os números contido em uma string.
@@ -17,45 +17,10 @@ Atualmente em construção, o objetivo é fornecer uma biblioteca de recursos ú
 
 ## Como Utilizar
 
-1. **Instalação via NuGet**: Você pode instalar as extensões via NuGet Package Manager executando o seguinte comando no Console do Gerenciador de Pacotes:
+**Instalação via NuGet**: Você pode instalar as extensões via NuGet Package Manager executando o seguinte comando no Console do Gerenciador de Pacotes:
 
 ```bash	
 dotnet add package W4G.Extensions
-```
-
-2. **Exemplos de Utilização**:
-
-* ToCurrency:
-
-```csharp
-using W4G.Extensions;
-class Program
-{
-    static void Main()
-    {
-        double valor = 12345.6789;
-
-        Console.WriteLine("Valor Informado: " + valor);
-        Console.WriteLine();
-        Console.WriteLine("Valor formatado: " + valor.ToCurrency());
-        Console.WriteLine("Valor formatado sem arredondamento: " + valor.ToCurrency(truncValue: true));
-        Console.WriteLine("Valor formatado sem casas decimais): " + valor.ToCurrency(0));
-        Console.WriteLine("Valor formatado com 3 casas decimais: " + valor.ToCurrency(3));
-        Console.WriteLine("Valor formatado com 3 casas decimais e sem arredondamento: " + valor.ToCurrency(3, true));
-        Console.WriteLine("Valor formatado usando a moeda (US)): " + valor.ToCurrency(cultureName: "en-US"));
-    }
-}
-```
-Output:
-```bash
-Valor Informado: 12345,6789
-
-Valor formatado: R$ 12.345,68
-Valor formatado sem arredondamento: R$ 12.345,67
-Valor formatado sem casas decimais): R$ 12.346
-Valor formatado com 3 casas decimais: R$ 12.345,679
-Valor formatado com 3 casas decimais e sem arredondamento: R$ 12.345,678
-Valor formatado usando a moeda (US)): $12,345.68
 ```
 
 ## Contribuindo
