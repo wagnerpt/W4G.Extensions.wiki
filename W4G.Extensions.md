@@ -7,13 +7,12 @@ Atualmente em construção, o objetivo é fornecer uma biblioteca de recursos ú
 ## Recursos Disponíveis (em constante atualização)
 
 ### Extensões para Números
-- **[ToCurrency](https://github.com/wagnerpt/W4G.Extensions/wiki/ToCurrency(...))**: Extensões para trabalhar com formação de valores monetários. Aplica-se a: tipos int, double ou decimal.
+- **[ToCurrency](https://github.com/wagnerpt/W4G.Extensions/wiki/ToCurrency)**: Formatação de valores monetários. Aplica-se a: tipos int, double ou decimal.
+- **[ToExtensionPTBR]**: Retorna o número por extenso em português. Aplica-se a: tipos int, long, double ou decimal.
 
 ### Extensões para Strings
-- **RetornarSomenteNumero**: Retorna somente os números contido em uma string.
-- **RetornarCNPJCPFSemDigito**: Retorna o CNPJ ou CPF sem os dígitos verificadores.  
-- **RetornarCNPJCPFDigito**: Retorna os dígitos verificadores do CNPJ ou CPF.                
-- **RemoveAcentuacao**: Remove acentos de uma string.
+- **OnlyNumbers**: Retorna somente os números contido em uma string.
+- **NoAccents**: Remove acentos de uma string e "ç".
 
 ## Como Utilizar
 
