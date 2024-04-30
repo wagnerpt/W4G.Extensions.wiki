@@ -1,5 +1,3 @@
-# W4G.Extensions
-
 Este repositório contém uma coleção de extensões para facilitar o desenvolvimento em diversas plataformas. 
 
 Atualmente em construção, o objetivo é fornecer uma biblioteca de recursos úteis e comuns para agilizar o processo de desenvolvimento.
