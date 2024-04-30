@@ -1,7 +1,7 @@
 Formatar valores numéricos em moeda.
 
 ```csharp
-ToCurrency([int? decimalPlaces, bool truncValue, string? cultureName])
+var stringCurrency = value.ToCurrency([int? decimalPlaces, bool truncValue, string? cultureName])
 ```
 
 ## Extends:
