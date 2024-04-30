@@ -1,11 +1,11 @@
 Formatar valores numéricos em moeda.
 
 ```csharp
-string ToCurrency(this decimal value, [int? decimalPlaces, bool truncValue, string? cultureName])
+ToCurrency([int? decimalPlaces, bool truncValue, string? cultureName])
 ```
 
 ## Extends:
-int, double e decimal.
+int, long, double e decimal.
 
 ## Parameters:
 - **decimalPlaces**: Informe o número de casas decimais, se não informado assume o padrão da moeda.
