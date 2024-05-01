@@ -1,7 +1,7 @@
 Remove a acentuação e "ç" de um texto.
 
 ```csharp
-string NoAccents(this string text)
+string NoAccents()
 ```
 
 ## Extends:
