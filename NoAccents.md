@@ -7,9 +7,6 @@ string NoAccents()
 ## Extends:
 string.
 
-## Parameters:
-- **text**: Texto a ser removido os acentos.
-
 ## Exemplos de Utilização
 
 ```csharp
