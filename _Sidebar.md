@@ -2,7 +2,7 @@
 - [ToCurrency](https://github.com/wagnerpt/W4G.Extensions/wiki/ToCurrency)
 - [ToExtensionMoneyBRL](https://github.com/wagnerpt/W4G.Extensions/wiki/ToExtensionMoneyBRL)
 - [ToExtensionValueBR](https://github.com/wagnerpt/W4G.Extensions/wiki/ToExtensionValueBR)
-#### Strings
+#### [Strings](https://github.com/wagnerpt/W4G.Extensions/wiki/Extens%C3%B5es-para-Strings)
 - [NoAccents](https://github.com/wagnerpt/W4G.Extensions/wiki/NoAccents)
 - [OnlyNumbers](https://github.com/wagnerpt/W4G.Extensions/wiki/OnlyNumbers)
 #### CPF
