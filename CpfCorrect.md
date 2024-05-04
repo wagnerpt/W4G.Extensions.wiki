@@ -1,7 +1,7 @@
 Devolve o CPF informado com os dígitos corretos.
 
 ```csharp
-bool CpfCorrect()
+string CpfCorrect()
 ```
 
 ## Extends
