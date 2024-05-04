@@ -5,11 +5,11 @@
 #### [Strings](https://github.com/wagnerpt/W4G.Extensions/wiki/Extens%C3%B5es-para-Strings)
 - [NoAccents](https://github.com/wagnerpt/W4G.Extensions/wiki/NoAccents)
 - [OnlyNumbers](https://github.com/wagnerpt/W4G.Extensions/wiki/OnlyNumbers)
-#### CPF
+#### [CPF](https://github.com/wagnerpt/W4G.Extensions/wiki/Extens%C3%B5es-para-documentos#cpf)
 - [CpfIsValid](https://github.com/wagnerpt/W4G.Extensions/wiki/CpfIsValid)
 - [CpfCorrect](https://github.com/wagnerpt/W4G.Extensions/wiki/CpfCorrect)
 - [CpfFormat](https://github.com/wagnerpt/W4G.Extensions/wiki/CpfFormat)
-#### CNPJ
+#### [CNPJ](https://github.com/wagnerpt/W4G.Extensions/wiki/Extens%C3%B5es-para-documentos#cnpj)
 - [CnpjIsValid](https://github.com/wagnerpt/W4G.Extensions/wiki/CnpjIsValid)
 - [CnpjCorrect](https://github.com/wagnerpt/W4G.Extensions/wiki/CnpjCorrect)
 - [CnpjFormat](https://github.com/wagnerpt/W4G.Extensions/wiki/CnpjFormat)
