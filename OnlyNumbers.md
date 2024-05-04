@@ -1,7 +1,7 @@
 Retorna somente os números contido em uma string.
 
 ```csharp
-string OnlyNumbers(this string text)
+string OnlyNumbers()
 ```
 
 ## Extends:
