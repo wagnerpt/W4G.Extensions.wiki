@@ -4,7 +4,7 @@ Retorna se o valor informado é um número de CPF válido.
 bool CpfIsValid()
 ```
 
-## Extends:
+## Extends
 string.
 
 ## Exemplos de Utilização
