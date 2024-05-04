@@ -1,0 +1,15 @@
+#### Números
+- [ToCurrency](https://github.com/wagnerpt/W4G.Extensions/wiki/ToCurrency)
+- [ToExtensionMoneyBRL](https://github.com/wagnerpt/W4G.Extensions/wiki/ToExtensionMoneyBRL)
+- [ToExtensionValueBR](https://github.com/wagnerpt/W4G.Extensions/wiki/ToExtensionValueBR)
+#### Strings
+- [NoAccents](https://github.com/wagnerpt/W4G.Extensions/wiki/NoAccents)
+- [OnlyNumbers](https://github.com/wagnerpt/W4G.Extensions/wiki/OnlyNumbers)
+#### CPF
+- [CpfIsValid](https://github.com/wagnerpt/W4G.Extensions/wiki/CpfIsValid)
+- [CpfCorrect](https://github.com/wagnerpt/W4G.Extensions/wiki/CpfCorrect)
+- [CpfFormat](https://github.com/wagnerpt/W4G.Extensions/wiki/CpfFormat)
+#### CNPJ
+- [CnpjIsValid](https://github.com/wagnerpt/W4G.Extensions/wiki/CnpjIsValid)
+- [CnpjCorrect](https://github.com/wagnerpt/W4G.Extensions/wiki/CnpjCorrect)
+- [CnpjFormat](https://github.com/wagnerpt/W4G.Extensions/wiki/CnpjFormat)
