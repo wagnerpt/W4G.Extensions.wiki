@@ -1,4 +1,4 @@
-#### Números
+#### [Números](https://github.com/wagnerpt/W4G.Extensions/wiki/Extens%C3%B5es-para-N%C3%BAmeros)
 - [ToCurrency](https://github.com/wagnerpt/W4G.Extensions/wiki/ToCurrency)
 - [ToExtensionMoneyBRL](https://github.com/wagnerpt/W4G.Extensions/wiki/ToExtensionMoneyBRL)
 - [ToExtensionValueBR](https://github.com/wagnerpt/W4G.Extensions/wiki/ToExtensionValueBR)
