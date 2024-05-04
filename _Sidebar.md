@@ -13,3 +13,6 @@
 - [CnpjIsValid](https://github.com/wagnerpt/W4G.Extensions/wiki/CnpjIsValid)
 - [CnpjCorrect](https://github.com/wagnerpt/W4G.Extensions/wiki/CnpjCorrect)
 - [CnpjFormat](https://github.com/wagnerpt/W4G.Extensions/wiki/CnpjFormat)
+#### Serialização
+- [ToJson](https://github.com/wagnerpt/W4G.Extensions/wiki/ToJson)
+- [ToXml](https://github.com/wagnerpt/W4G.Extensions/wiki/ToXml)
