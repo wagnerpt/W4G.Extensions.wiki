@@ -22,6 +22,6 @@ class Program
 ```
 
 Output:
-```bash
+```json
 {"nome":"João","sobrenome":"Silva","endereco":{"rua":"Rua Um","numero":"2","cep":"00001-001"}}
 ```
