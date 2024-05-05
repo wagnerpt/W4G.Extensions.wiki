@@ -14,8 +14,13 @@ string ToJson(Type? type, Formatting formatting, JsonSerializerSettings? setting
 ## Extends
 Todos objetos.
 
-## Exemplos de Utilização
+## Parameters:
+- **formatting**: Indica como a saída deve ser formatada.
+- **converters**: Uma coleção de conversores usados ​​durante a serialização.
+- **settings**: O Newtonsoft.Json.JsonSerializerSettings usado para serializar o objeto. Se for nulo, as configurações de serialização padrão serão usadas.
+- **type**: O tipo do valor que está sendo serializado. Este parâmetro é usado quando Newtonsoft.Json.JsonSerializer.TypeNameHandling é Newtonsoft.Json.TypeNameHandling.Auto para gravar o nome do tipo se o tipo do valor não corresponder.
 
+## Exemplos de Utilização
 ```csharp
 using W4G.Extensions;
 class Program
@@ -27,7 +32,6 @@ class Program
     }
 }
 ```
-
 Output:
 ```json
 {"nome":"João","sobrenome":"Silva","endereco":{"rua":"Rua Um","numero":"2","cep":"00001-001"}}
