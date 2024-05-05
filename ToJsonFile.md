@@ -20,7 +20,7 @@ class Program
     static void Main()
     {
         var value = new { nome = "João", sobrenome = "Silva", endereco= new { rua = "Rua Um", numero = "2", cep = "00001-001" };
-        value.ToJsonFile();
+        value.ToJsonFile("C:\\arquivo.json");
     }
 }
 ```
