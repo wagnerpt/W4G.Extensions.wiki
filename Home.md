@@ -22,8 +22,8 @@ Atualmente em construção, o objetivo é fornecer uma biblioteca de recursos ú
 ### Extensões para Strings ([detalhes](https://github.com/wagnerpt/W4G.Extensions/wiki/Extens%C3%B5es-para-Strings))
 [NoAccents](https://github.com/wagnerpt/W4G.Extensions/wiki/NoAccents), [OnlyNumbers](https://github.com/wagnerpt/W4G.Extensions/wiki/OnlyNumbers).
 
-**Extensões para Enums** ([detalhes](https://github.com/wagnerpt/W4G.Extensions/wiki/Extens%C3%B5es-para-Enums))
-[GetDescription](https://github.com/wagnerpt/W4G.Extensions/wiki/Enum.GetDescription), [IsValid](https://github.com/wagnerpt/W4G.Extensions/wiki/Enum.IsValid), [HasValue](https://github.com/wagnerpt/W4G.Extensions/wiki/Enum.HasValue), [ToList](https://github.com/wagnerpt/W4G.Extensions/wiki/Enum.ToList).
+### Extensões para Enums ([detalhes](https://github.com/wagnerpt/W4G.Extensions/wiki/Extens%C3%B5es-para-Enums))
+[Description](https://github.com/wagnerpt/W4G.Extensions/wiki/Enum.Description), [IsValid](https://github.com/wagnerpt/W4G.Extensions/wiki/Enum.IsValid), [HasValue](https://github.com/wagnerpt/W4G.Extensions/wiki/Enum.HasValue), [ToList](https://github.com/wagnerpt/W4G.Extensions/wiki/Enum.ToList).
 
 ## Como Utilizar
 
