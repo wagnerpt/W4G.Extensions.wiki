@@ -20,11 +20,11 @@ Atualmente em construção, o objetivo é fornecer uma biblioteca de recursos ú
 - [ToCurrency](https://github.com/wagnerpt/W4G.Extensions/wiki/ToCurrency), [ToExtensionMoneyBRL](https://github.com/wagnerpt/W4G.Extensions/wiki/ToExtensionMoneyBRL), [ToExtensionValueBR](https://github.com/wagnerpt/W4G.Extensions/wiki/ToExtensionValueBR).
 
 #### **Extensões para Objects** ([detalhes](https://github.com/wagnerpt/W4G.Extensions/wiki/Methods#objects))
-- [AreEquals](https://github.com/wagnerpt/W4G.Extensions/wiki/AreEquals)
+- [AreEquals](https://github.com/wagnerpt/W4G.Extensions/wiki/AreEquals).
 
 #### **Extensões para Serialização** ([detalhes](https://github.com/wagnerpt/W4G.Extensions/wiki/Methods#serializa%C3%A7%C3%A3o))
-- **Json**: [ToJson](https://github.com/wagnerpt/W4G.Extensions/wiki/ToJson), [ToJsonFile](https://github.com/wagnerpt/W4G.Extensions/wiki/ToJson).
-- **XML**: [ToXml](https://github.com/wagnerpt/W4G.Extensions/wiki/ToXml), [ToXmlFile](https://github.com/wagnerpt/W4G.Extensions/wiki/ToXml).
+- **Json**: [FromJson](https://github.com/wagnerpt/W4G.Extensions/wiki/FromJson), [ToJson](https://github.com/wagnerpt/W4G.Extensions/wiki/ToJson), [ToJsonFile](https://github.com/wagnerpt/W4G.Extensions/wiki/ToJson).
+- **XML**: [FromXml](https://github.com/wagnerpt/W4G.Extensions/wiki/FromXml), [ToXml](https://github.com/wagnerpt/W4G.Extensions/wiki/ToXml), [ToXmlFile](https://github.com/wagnerpt/W4G.Extensions/wiki/ToXml).
 
 #### **Extensões para Strings** ([detalhes](https://github.com/wagnerpt/W4G.Extensions/wiki/Methods#strings))
 - [NoAccents](https://github.com/wagnerpt/W4G.Extensions/wiki/NoAccents), [OnlyNumbers](https://github.com/wagnerpt/W4G.Extensions/wiki/OnlyNumbers).
