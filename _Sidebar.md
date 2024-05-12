@@ -17,7 +17,7 @@
 - [NoAccents](https://github.com/wagnerpt/W4G.Extensions/wiki/NoAccents)
 - [OnlyNumbers](https://github.com/wagnerpt/W4G.Extensions/wiki/OnlyNumbers)
 #### [Enums](https://github.com/wagnerpt/W4G.Extensions/wiki/Extens%C3%B5es-para-Enums)
-- [GetDescription](https://github.com/wagnerpt/W4G.Extensions/wiki/Enum.Description)
+- [Description](https://github.com/wagnerpt/W4G.Extensions/wiki/Enum.Description)
 - [IsValid](https://github.com/wagnerpt/W4G.Extensions/wiki/Enum.IsValid)
 - [HasValue](https://github.com/wagnerpt/W4G.Extensions/wiki/Enum.HasValue)
 - [ToList](https://github.com/wagnerpt/W4G.Extensions/wiki/Enum.ToList)
