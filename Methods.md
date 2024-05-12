@@ -27,6 +27,6 @@
 - **[ToXml](https://github.com/wagnerpt/W4G.Extensions/wiki/ToXml)**:  Serializa o objeto especificado em uma string XML.
 - **[ToXmlFile](https://github.com/wagnerpt/W4G.Extensions/wiki/ToXmlFile)**: Serializa o objeto especificado em uma string XML e salva em arquivo.
 
-### Strings
+## Strings
 - **[NoAccents](https://github.com/wagnerpt/W4G.Extensions/wiki/NoAccents)**: Remove acentos e "ç" de uma string.
 - **[OnlyNumbers](https://github.com/wagnerpt/W4G.Extensions/wiki/OnlyNumbers)**: Retorna somente os números contido em uma string.
