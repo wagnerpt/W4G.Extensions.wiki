@@ -36,5 +36,5 @@ Output:
 ```bash
 "Gato"
 "Indefinido"
-"Elefante"
+"Elefant"
 ```
