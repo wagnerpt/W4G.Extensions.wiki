@@ -1,32 +1,31 @@
-## Documentos
-#### CPF
-- **[CpfIsValid](https://github.com/wagnerpt/W4G.Extensions/wiki/CpfIsValid)**: Validação de CPF.
-- **[CpfCorrect](https://github.com/wagnerpt/W4G.Extensions/wiki/CpfCorrect)**: Devolve o CPF informado com os dígitos corretos.
-- **[CpfFormat](https://github.com/wagnerpt/W4G.Extensions/wiki/CpfFormat)**: Aplica máscara ao CPF informado.
-#### CNPJ
-- **[CnpjIsValid](https://github.com/wagnerpt/W4G.Extensions/wiki/CnpjIsValid)**: Validação de CNPJ.
-- **[CnpjCorrect](https://github.com/wagnerpt/W4G.Extensions/wiki/CnpjCorrect)**: Devolve o CNPJ informado com os dígitos corretos.
-- **[CnpjFormat](https://github.com/wagnerpt/W4G.Extensions/wiki/CnpjFormat)**: Aplica máscara ao CNPJ informado.
+#### [CPF](https://github.com/wagnerpt/W4G.Extensions/wiki/Methods#cpf)
+- [CpfIsValid](https://github.com/wagnerpt/W4G.Extensions/wiki/CpfIsValid)
+- [CpfCorrect](https://github.com/wagnerpt/W4G.Extensions/wiki/CpfCorrect)
+- [CpfFormat](https://github.com/wagnerpt/W4G.Extensions/wiki/CpfFormat)
 
-## Enums
-- **[Description](https://github.com/wagnerpt/W4G.Extensions/wiki/Enum.Description)**: Pega a descrição do valor de um Enum.
-- **[IsValid](https://github.com/wagnerpt/W4G.Extensions/wiki/Enum.IsValid)**: Verifica se o enum especificado, é um membro válido do Enum.
-- **[HasValue](https://github.com/wagnerpt/W4G.Extensions/wiki/Enum.HasValue)**: Verifica se um valor específico existe em um enum.
-- **[ToList](https://github.com/wagnerpt/W4G.Extensions/wiki/Enum.ToList)**: Converte um enum em uma lista de seus valores.
+#### [CNPJ](https://github.com/wagnerpt/W4G.Extensions/wiki/Methods#cnpj)
+- [CnpjIsValid](https://github.com/wagnerpt/W4G.Extensions/wiki/CnpjIsValid)
+- [CnpjCorrect](https://github.com/wagnerpt/W4G.Extensions/wiki/CnpjCorrect)
+- [CnpjFormat](https://github.com/wagnerpt/W4G.Extensions/wiki/CnpjFormat)
 
-## Números
-- **[ToCurrency](https://github.com/wagnerpt/W4G.Extensions/wiki/ToCurrency)**: Formatação de valores monetários. Aplica-se a: tipos int, double ou decimal.
-- **[ToExtensionMoneyBRL](https://github.com/wagnerpt/W4G.Extensions/wiki/ToExtensionMoneyBRL)**: Retorna o valor por extenso em reais (R$). Aplica-se a: tipos int, long, double ou decimal.
-- **[ToExtensionValueBR](https://github.com/wagnerpt/W4G.Extensions/wiki/ToExtensionValueBR)**: Retorna o número por extenso em português. Aplica-se a: tipos int, long, double ou decimal.
+#### [Enums](https://github.com/wagnerpt/W4G.Extensions/wiki/Methods#enums)
+- [Description](https://github.com/wagnerpt/W4G.Extensions/wiki/Enum.Description)
+- [IsValid](https://github.com/wagnerpt/W4G.Extensions/wiki/Enum.IsValid)
+- [HasValue](https://github.com/wagnerpt/W4G.Extensions/wiki/Enum.HasValue)
+- [ToList](https://github.com/wagnerpt/W4G.Extensions/wiki/Enum.ToList)
 
-## Serialização
-#### Json
-- **[ToJson](https://github.com/wagnerpt/W4G.Extensions/wiki/ToJson)**:  Serializa o objeto especificado em uma string JSON.
-- **[ToJsonFile](https://github.com/wagnerpt/W4G.Extensions/wiki/ToJsonFile)**:  Serializa o objeto especificado em uma string JSON e salva em arquivo.
-#### XML
-- **[ToXml](https://github.com/wagnerpt/W4G.Extensions/wiki/ToXml)**:  Serializa o objeto especificado em uma string XML.
-- **[ToXmlFile](https://github.com/wagnerpt/W4G.Extensions/wiki/ToXmlFile)**: Serializa o objeto especificado em uma string XML e salva em arquivo.
+#### [Números](https://github.com/wagnerpt/W4G.Extensions/wiki/Methods#n%C3%BAmeros)
+- [ToCurrency](https://github.com/wagnerpt/W4G.Extensions/wiki/ToCurrency)
+- [ToExtensionMoneyBRL](https://github.com/wagnerpt/W4G.Extensions/wiki/ToExtensionMoneyBRL)
+- [ToExtensionValueBR](https://github.com/wagnerpt/W4G.Extensions/wiki/ToExtensionValueBR)
 
-## Strings
-- **[NoAccents](https://github.com/wagnerpt/W4G.Extensions/wiki/NoAccents)**: Remove acentos e "ç" de uma string.
-- **[OnlyNumbers](https://github.com/wagnerpt/W4G.Extensions/wiki/OnlyNumbers)**: Retorna somente os números contido em uma string.
+#### [Objects](https://github.com/wagnerpt/W4G.Extensions/wiki/Methods#objects)
+- [AreEquals](https://github.com/wagnerpt/W4G.Extensions/wiki/AreEquals)
+
+#### [Serialização](https://github.com/wagnerpt/W4G.Extensions/wiki/Methods#serializa%C3%A7%C3%A3o)
+- [ToJson](https://github.com/wagnerpt/W4G.Extensions/wiki/ToJson), [ToJsonFile](https://github.com/wagnerpt/W4G.Extensions/wiki/ToJsonFile)
+- [ToXml](https://github.com/wagnerpt/W4G.Extensions/wiki/ToXml), [ToXmlFile](https://github.com/wagnerpt/W4G.Extensions/wiki/ToXmlFile)
+
+#### [Strings](https://github.com/wagnerpt/W4G.Extensions/wiki/Methods#strings)
+- [NoAccents](https://github.com/wagnerpt/W4G.Extensions/wiki/NoAccents)
+- [OnlyNumbers](https://github.com/wagnerpt/W4G.Extensions/wiki/OnlyNumbers)
