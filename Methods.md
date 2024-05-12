@@ -24,6 +24,7 @@
 
 ## Serialização
 #### Json
+- **[FromJson](https://github.com/wagnerpt/W4G.Extensions/wiki/FromJson)**:  Desserializa um Json em um objeto do tipo especificado.
 - **[ToJson](https://github.com/wagnerpt/W4G.Extensions/wiki/ToJson)**:  Serializa o objeto especificado em uma string JSON.
 - **[ToJsonFile](https://github.com/wagnerpt/W4G.Extensions/wiki/ToJsonFile)**:  Serializa o objeto especificado em uma string JSON e salva em arquivo.
 #### XML
