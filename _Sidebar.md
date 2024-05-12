@@ -23,8 +23,8 @@
 - [AreEquals](https://github.com/wagnerpt/W4G.Extensions/wiki/AreEquals)
 
 #### [Serialização](https://github.com/wagnerpt/W4G.Extensions/wiki/Methods#serializa%C3%A7%C3%A3o)
-- [ToJson](https://github.com/wagnerpt/W4G.Extensions/wiki/ToJson), [ToJsonFile](https://github.com/wagnerpt/W4G.Extensions/wiki/ToJsonFile)
-- [ToXml](https://github.com/wagnerpt/W4G.Extensions/wiki/ToXml), [ToXmlFile](https://github.com/wagnerpt/W4G.Extensions/wiki/ToXmlFile)
+- [FromJson](https://github.com/wagnerpt/W4G.Extensions/wiki/FromJson), [ToJson](https://github.com/wagnerpt/W4G.Extensions/wiki/ToJson), [ToJsonFile](https://github.com/wagnerpt/W4G.Extensions/wiki/ToJsonFile)
+- [FromXml](https://github.com/wagnerpt/W4G.Extensions/wiki/FromXml), [ToXml](https://github.com/wagnerpt/W4G.Extensions/wiki/ToXml), [ToXmlFile](https://github.com/wagnerpt/W4G.Extensions/wiki/ToXmlFile)
 
 #### [Strings](https://github.com/wagnerpt/W4G.Extensions/wiki/Methods#strings)
 - [NoAccents](https://github.com/wagnerpt/W4G.Extensions/wiki/NoAccents)
