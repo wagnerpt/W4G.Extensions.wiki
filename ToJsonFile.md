@@ -5,6 +5,9 @@ void ToJsonFile(string path)
 void ToJsonFile(string path, Encoding encoding)
 ```
 
+## Dependencies
+Newtonsoft.Json (>= 13.0.1) - Versões anteriores foram apontadas com vulnerabilidade. Caso seu projeto utilize uma versão anterior, recomendamos fortemente a atualização.
+
 ## Extends
 Todos objetos.
 
