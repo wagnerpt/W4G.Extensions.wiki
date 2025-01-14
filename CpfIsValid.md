@@ -10,7 +10,7 @@ string.
 ## Exemplos de Utilização
 
 ```csharp
-using W4G.Extensions;
+using W4G.Extensions.Documents;
 class Program
 {
     static void Main()
