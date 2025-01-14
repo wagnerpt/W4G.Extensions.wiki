@@ -1,3 +1,8 @@
+#### [CEP](https://github.com/wagnerpt/W4G.Extensions/wiki/Methods#cep)
+- [CepIsValid](https://github.com/wagnerpt/W4G.Extensions/wiki/CepIsValid)
+- [CepInfo](https://github.com/wagnerpt/W4G.Extensions/wiki/CepInfo)
+- [CepFormat](https://github.com/wagnerpt/W4G.Extensions/wiki/CepFormat)
+
 #### [CPF](https://github.com/wagnerpt/W4G.Extensions/wiki/Methods#cpf)
 - [CpfIsValid](https://github.com/wagnerpt/W4G.Extensions/wiki/CpfIsValid)
 - [CpfCorrect](https://github.com/wagnerpt/W4G.Extensions/wiki/CpfCorrect)
