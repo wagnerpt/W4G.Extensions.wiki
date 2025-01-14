@@ -29,7 +29,7 @@ class Program
     static void Main()
     {
         string cep = "01.001-001";
-        var dados = value.CepInfo()
+        var dados = cep.CepInfo()
         Console.WriteLine($"Logradouro: {info.Logradouro}");
         Console.WriteLine($"Bairro: {info.Bairro}");
         Console.WriteLine($"Cidade: {info.Localidade}");
