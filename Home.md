@@ -14,7 +14,7 @@ Atualmente em construção, o objetivo é fornecer uma biblioteca de recursos ú
 - **CNPJ**: [CnpjIsValid](https://github.com/wagnerpt/W4G.Extensions/wiki/CnpjIsValid), [CnpjCorrect](https://github.com/wagnerpt/W4G.Extensions/wiki/CnpjCorrect), [CnpjFormat](https://github.com/wagnerpt/W4G.Extensions/wiki/CnpjFormat).
 
 #### **Extensões para CEP** ([detalhes](https://github.com/wagnerpt/W4G.Extensions/wiki/Methods#cep))
-- [CepInfo](https://github.com/wagnerpt/W4G.Extensions/wiki/Cep.Info), [CepIsValid](https://github.com/wagnerpt/W4G.Extensions/wiki/Cep.IsValid), [CepFormat](https://github.com/wagnerpt/W4G.Extensions/wiki/Cep.Format).
+- [CepInfo](https://github.com/wagnerpt/W4G.Extensions/wiki/CepInfo), [CepIsValid](https://github.com/wagnerpt/W4G.Extensions/wiki/CepIsValid), [CepFormat](https://github.com/wagnerpt/W4G.Extensions/wiki/CepFormat).
 	
 *Esta extensão utiliza a API [ViaCEP](https://viacep.com.br/) para obter informações sobre o CEP informado.
 
