@@ -1,8 +1,21 @@
-Retorna se o valor informado é um número de CEP válido.
+Retorna os dados de endereço de um número de CEP válido.
 
 ```csharp
-bool CepIsValid()
+Endereco CepInfo()
 ```
+A classe Endereco devolvida pelo método tem os atributos:
+``` csharp
+string Cep
+string Logradouro
+string Complemento
+string Bairro
+string Localidade
+string Uf
+string Ibge
+string Gia
+string Ddd
+string Siafi
+``` 
 
 ## Extends
 string.
@@ -16,12 +29,13 @@ class Program
     static void Main()
     {
         var value = "01.001-001";
-        Console.WriteLine(value.CepIsValid());
+        var dados = value.CepInfo()
+        Console.WriteLine(dados.Logradouro);
     }
 }
 ```
 
 Output:
 ```bash
-true
+Praça da Sé
 ```
