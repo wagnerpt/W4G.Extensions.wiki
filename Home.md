@@ -13,6 +13,11 @@ Atualmente em construção, o objetivo é fornecer uma biblioteca de recursos ú
 - **CPF**: [CpfIsValid](https://github.com/wagnerpt/W4G.Extensions/wiki/CpfIsValid), [CpfCorrect](https://github.com/wagnerpt/W4G.Extensions/wiki/CpfCorrect), [CpfFormat](https://github.com/wagnerpt/W4G.Extensions/wiki/CpfFormat).
 - **CNPJ**: [CnpjIsValid](https://github.com/wagnerpt/W4G.Extensions/wiki/CnpjIsValid), [CnpjCorrect](https://github.com/wagnerpt/W4G.Extensions/wiki/CnpjCorrect), [CnpjFormat](https://github.com/wagnerpt/W4G.Extensions/wiki/CnpjFormat).
 
+#### **Extensões para CEP** ([detalhes](https://github.com/wagnerpt/W4G.Extensions/wiki/Methods#cep))
+- [CepInfo](https://github.com/wagnerpt/W4G.Extensions/wiki/Cep.Info), [CepIsValid](https://github.com/wagnerpt/W4G.Extensions/wiki/Cep.IsValid), [CepFormat](https://github.com/wagnerpt/W4G.Extensions/wiki/Cep.Format).
+	
+*Esta extensão utiliza a API [ViaCEP](https://viacep.com.br/) para obter informações sobre o CEP informado.
+
 #### **Extensões para Enums** ([detalhes](https://github.com/wagnerpt/W4G.Extensions/wiki/Methods#enums))
 - [Description](https://github.com/wagnerpt/W4G.Extensions/wiki/Enum.Description), [IsValid](https://github.com/wagnerpt/W4G.Extensions/wiki/Enum.IsValid), [HasValue](https://github.com/wagnerpt/W4G.Extensions/wiki/Enum.HasValue), [ToList](https://github.com/wagnerpt/W4G.Extensions/wiki/Enum.ToList).
 
